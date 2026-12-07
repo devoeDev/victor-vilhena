@@ -1,0 +1,36 @@
+# Dependências
+node_modules/
+
+# Build de produção (remova "dist/" se precisar subir o build compilado via Git)
+dist/
+dist-ssr/
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Cache Vite / TypeScript
+.vite/
+*.tsbuildinfo
+
+# Editores e Sistema Operacional
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
